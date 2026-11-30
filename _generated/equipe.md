@@ -29,4 +29,8 @@
 <article class="membre"><div class="avatar avatar-initiales" aria-hidden="true">KS</div><div class="membre-corps"><h4>Kemisha Sidibe</h4><p class="membre-prog">Doctorat clinique en neuropsychologie · UQTR</p><p class="membre-info">Depuis 2025</p><p class="membre-info">Codirection : Édith Durand</p><details><summary>Projet</summary><p>Biofeedback haptique de la variabilité de la fréquence cardiaque pour l’accès lexical et la discrimination mnésique</p></details></div></article>
 <article class="membre"><img class="avatar" src="files/profiles/FVachon.jpeg" alt="Photo de Florence Vachon"><div class="membre-corps"><h4>Florence Vachon</h4><p class="membre-prog">Doctorat clinique en neuropsychologie · UQTR</p><p class="membre-info">Depuis 2024</p><p class="membre-info">Codirection : Édith Durand</p><details><summary>Projet</summary><p>Améliorer la variabilité de la fréquence cardiaque pour améliorer l’accès lexical dans l’aphasie</p></details></div></article>
 </div>
+<h3>Maîtrise</h3>
+<div class="grille-membres">
+<article class="membre"><div class="avatar avatar-initiales" aria-hidden="true">OM</div><div class="membre-corps"><h4>Océane Mourgues</h4><p class="membre-prog">Maîtrise en psychologie · UdeM</p><p class="membre-info">Depuis 2024</p><p class="membre-info">Codirection : Simon Rigoulot</p><details><summary>Projet</summary><p>Effet d’amplification émotionnelle dans la perception de groupes de visages :Effet d’une présentation multimodale</p></details></div></article>
+</div>
 ```

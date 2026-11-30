@@ -228,6 +228,7 @@ TYPES_CONF <- list(oral = c("Communication orale", "Oral presentation"),
 GROUPES <- list(PhD = c("Doctorat en recherche", "Research PhD"),
                 `R/I` = c("Doctorat recherche-intervention", "Research-intervention doctorate"),
                 DPsy = c("Doctorat clinique (D.Psy)", "Clinical doctorate (D.Psy)"),
+                Mait = c("Maîtrise", "Master's"),
                 Bacc = c("Baccalauréat", "Undergraduate"), Med = c("Médecine", "Medicine"),
                 Assistanat = c("Assistanat de recherche", "Research assistants"))
 
@@ -242,6 +243,7 @@ ROLES_EN <- c("^Étudiant-e" = "Student", "^Assistante? de recherche" = "Researc
               "^Doctorat recherche/intervention en neuropsychologie" = "Research-intervention doctorate in neuropsychology",
               "^Doctorat en sciences de la réadaptation" = "PhD in rehabilitation sciences",
               "^Doctorat en psychologie cognitive" = "PhD in cognitive psychology",
+              "^Maîtrise en psychologie" = "Master's in psychology",
               "^Activité de recherche, 3e année de Bac\\." = "Undergraduate research project (3rd year)")
 
 traduire_role <- function(x, lg) {
